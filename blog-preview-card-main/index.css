@@ -1,0 +1,55 @@
+.figtree{
+  font-family: "Figtree", sans-serif;
+}
+
+body{
+    font-family: "Figtree", sans-serif;
+    background-color: #F4D04E;
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+}
+.main-card{
+    margin: 5px;
+    background-color: #FFFF;
+    border: 1.5px solid #111111;
+    box-shadow:7px 7px #111111;
+    border-radius: 15px;
+    padding: 1.5rem;
+}
+
+.main-img{
+    display: block;
+    width: 100%;
+    border-radius: 12px;
+    margin: 0px 0px 20px 0px;
+}
+.avatar_img{
+    width: 40px;
+}
+.T1{
+    font-weight: 700;
+    background-color: #F4D04E;
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+}
+
+.T2{
+    font-weight: 500;
+}
+.T3{
+    font-weight: bold;
+}
+.T4{
+    font-weight: 700;
+    line-height: 1;
+}
+pre{
+    color: #6B6B6B;
+}
+.avatar{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
